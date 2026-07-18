@@ -1,0 +1,50 @@
+:root {
+            --primary-travel: #0077b6;
+            --secondary-travel: #00b4d8;
+            --dark-travel: #03045e;
+        }
+        
+        .navbar-brand {
+            font-weight: 700;
+            color: var(--dark-travel) !important;
+        }
+
+        /* Section Héros avec image de fond */
+        .hero-section {
+            background: linear-gradient(rgba(3, 4, 94, 0.45), rgba(3, 4, 94, 0.45)), 
+                        url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 1px 1px 10px rgba(0, 0, 0, 0.5);
+        }
+
+        .btn-travel {
+            background-color: var(--secondary-travel);
+            color: white;
+            border: none;
+            padding: 10px 30px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn-travel:hover {
+            background-color: var(--primary-travel);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .section-padding {
+            padding: 80px 0;
+        }
+
+        .card-img-top {
+            height: 250px;
+            object-fit: cover;
+        }
+
+        footer {
+            background-color: var(--dark-travel);
+        }
